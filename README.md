@@ -1,6 +1,6 @@
-# Dotfiles and macOS system setup scripts
+**Dotfiles and macOS system setup scripts**
 
-## System Preferences
+# System Preferences
 - Go to _Accessibility -> Pointer Control -> Mouse & Trackpad -> Trackpad Options..._
     - there, select _Enable dragging_ with the _without drag lock_ option.
 - Go to _Accessibility -> Display_ and in the main settings
@@ -10,7 +10,7 @@
 - Go to _Keyboard -> Keyboard Shortcuts... -> Spotlight_ and disable everything (use Monarch for everything).
 - Go to _Keyboard -> Keyboard Shortcuts... -> Screenshots_ and disable everything (use Shottr for everything).
 
-## More hidden settings
+# More hidden settings
 - Change hidden settings from the command line
     - Decrease the key repeat delays even further:
         - `defaults write -g ApplePressAndHoldEnabled -bool false`
@@ -32,11 +32,11 @@
     - `control + :`: trigger Text Lens
     - `control + '`: trigger Maccy
 
-## Homebrew
+# Homebrew
 1. Install __Homebrew__ by following the instructions at [this link](https://brew.sh/) _including_ the __Cask__ utility
 2. Run the install script `brew.sh`
 
-## Mac App Store
+# Mac App Store
 Install these apps from the Mac App Store:
 - Microsoft apps
   (installation via the Mac App Store alleviates Microsoft Update pop-ups)
@@ -49,14 +49,14 @@ Install these apps from the Mac App Store:
 - HEIC Converter
 - One Thing
 
-## Browser extensions
-### Safari
+# Browser extensions
+## Safari
 - Feedbin
 - Hush
 - Save to Raindrop.io
 - SocialFocus
 - uBlock Origin Lite
-### Chromium (e.g. Helium)
+## Chromium (e.g. Helium)
 - uBlock Origin (preferably the full version; otherwise the "Lite" version)
 - Vimium
 - Web Archives
@@ -74,10 +74,10 @@ YouTube corner:
 - Return YouTube Dislike
 - SponsorBlock for YouTube
 
-## Symlinks
+# Symlinks
 Create symbolic links to reference the dotfiles outside the repository by running `./symlink.sh`.
 
-## Karabiner
+# Karabiner
 In _Function Keys -> For all devices_, set:
 - F1 to "display brightness decrement"
 - F2 to "display brightness increment"
