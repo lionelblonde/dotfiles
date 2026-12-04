@@ -48,7 +48,6 @@ Install these apps from the Mac App Store:
 - DaisyDisk
 - HEIC Converter
 - One Thing
-- One Task
 
 # Browser extensions
 ## Safari
